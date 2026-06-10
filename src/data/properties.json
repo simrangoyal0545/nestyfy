@@ -1,0 +1,331 @@
+[
+  {
+    "id": "nest-001",
+    "name": "The Aurelia Mansion",
+    "description": "Perched on a private ridge overlooking the coastline, The Aurelia Mansion represents the pinnacle of modern luxury architecture. Featuring double-height ceilings, a limestone facade, custom hand-carved wood accents, and walls of glass that slide open to integrate the infinity pool deck. This architectural masterpiece provides seamless indoor-outdoor living, a state-of-the-art wellness wing, and private vineyard views.",
+    "price": 14500000,
+    "type": "Mansion",
+    "status": "For Sale",
+    "beds": 6,
+    "baths": 8,
+    "sqft": 11200,
+    "pricePerSqft": 1294,
+    "yearBuilt": 2024,
+    "location": {
+      "city": "Malibu",
+      "neighborhood": "Point Dume",
+      "address": "27400 Pacific Coast Highway"
+    },
+    "amenities": [
+      "Infinity Pool",
+      "Smart Home Automation",
+      "1000-Bottle Wine Cellar",
+      "Private Spa & Steam Room",
+      "Home Cinema",
+      "Helipad Access",
+      "Private Beach Pathway",
+      "6-Car Gallery Garage"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "agent": {
+      "name": "Christian Voss",
+      "photo": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=300&q=80",
+      "phone": "+1 (310) 555-0182",
+      "email": "c.voss@nestefy.com",
+      "experience": "14 Years"
+    },
+    "featured": true
+  },
+  {
+    "id": "nest-002",
+    "name": "Highline Sky Penthouse",
+    "description": "Rising 80 floors above the city, the Highline Sky Penthouse offers breathtaking 360-degree views of the skyline and river. With design cues from premium yacht aesthetics, this property features polished white lacquer panels, calacatta marble floors, and custom light fixtures. The private wrap-around terrace features an outdoor kitchen and a heated glass-sided plunge pool.",
+    "price": 8200000,
+    "type": "Penthouse",
+    "status": "For Sale",
+    "beds": 3,
+    "baths": 4,
+    "sqft": 5400,
+    "pricePerSqft": 1518,
+    "yearBuilt": 2023,
+    "location": {
+      "city": "New York",
+      "neighborhood": "Hudson Yards",
+      "address": "550 West 34th St, PH-B"
+    },
+    "amenities": [
+      "Wrap-around Terrace",
+      "Private Plunge Pool",
+      "24/7 White-glove Concierge",
+      "Dual Master Suites",
+      "Chef's Kitchen",
+      "Integrated Audio System",
+      "Private Elevators",
+      "Panoramic Sky Lounge Access"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "agent": {
+      "name": "Elena Rostova",
+      "photo": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80",
+      "phone": "+1 (212) 555-0143",
+      "email": "e.rostova@nestefy.com",
+      "experience": "9 Years"
+    },
+    "featured": true
+  },
+  {
+    "id": "nest-003",
+    "name": "Villa Seraphina",
+    "description": "Embodying the essence of classic Mediterranean grandeur merged with contemporary minimalism, Villa Seraphina features stunning arches, natural plaster walls, and curated designer furniture. Nestled within manicured olive groves and lavender fields, this villa boasts a private tennis court, dual outdoor dining pergolas, and a stunning sun-drenched courtyard.",
+    "price": 6400000,
+    "type": "Villa",
+    "status": "For Sale",
+    "beds": 4,
+    "baths": 5,
+    "sqft": 6800,
+    "pricePerSqft": 941,
+    "yearBuilt": 2022,
+    "location": {
+      "city": "Santa Barbara",
+      "neighborhood": "Montecito",
+      "address": "1482 East Valley Rd"
+    },
+    "amenities": [
+      "Private Olive Grove",
+      "Tennis Court",
+      "Central Courtyard",
+      "Stone Pizza Oven",
+      "Guest Guesthouse",
+      "Solar Energy System",
+      "Wine Tasting Room",
+      "Custom Water Features"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "agent": {
+      "name": "Christian Voss",
+      "photo": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=300&q=80",
+      "phone": "+1 (310) 555-0182",
+      "email": "c.voss@nestefy.com",
+      "experience": "14 Years"
+    },
+    "featured": true
+  },
+  {
+    "id": "nest-004",
+    "name": "The Lumen Glasshouse",
+    "description": "Constructed from structural black steel and ultra-clear insulated glass panels, The Lumen is a modern design jewel hidden inside a redwood forest. The house cantilevers over a seasonal creek, offering an unmatched feeling of immersion in nature. Features custom walnut cabinetry, heated terrazzo floors, and a minimal floating steel fireplace.",
+    "price": 4150000,
+    "type": "Villa",
+    "status": "For Sale",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 3900,
+    "pricePerSqft": 1064,
+    "yearBuilt": 2023,
+    "location": {
+      "city": "Aspen",
+      "neighborhood": "Red Mountain",
+      "address": "812 Hunter Creek Rd"
+    },
+    "amenities": [
+      "Redwood Forest Surroundings",
+      "Heated Terrazzo Floors",
+      "Creek-side Viewing Deck",
+      "Smart Tinting Glass",
+      "Geothermal Heating",
+      "Outdoor Cedar Hot Tub",
+      "Custom Walnut Kitchen",
+      "Private Studio Space"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "agent": {
+      "name": "Marcus Sterling",
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80",
+      "phone": "+1 (970) 555-0199",
+      "email": "m.sterling@nestefy.com",
+      "experience": "11 Years"
+    },
+    "featured": false
+  },
+  {
+    "id": "nest-005",
+    "name": "One Centenary Plaza",
+    "description": "An ultra-premium corporate headquarters located in the core financial district. Offering three levels of flexible double-skin glass curtain wall office spaces, high-speed customized destination dispatch lifts, a private executive garden on the roof, and a high-spec security control center. Perfect for marquee corporate headquarters or institutional asset acquisition.",
+    "price": 28900000,
+    "type": "Office",
+    "status": "For Sale",
+    "beds": 0,
+    "baths": 16,
+    "sqft": 45000,
+    "pricePerSqft": 642,
+    "yearBuilt": 2021,
+    "location": {
+      "city": "New York",
+      "neighborhood": "Financial District",
+      "address": "120 Broadway"
+    },
+    "amenities": [
+      "Executive Roof Garden",
+      "LEED Platinum Certified",
+      "Destination Dispatch Lifts",
+      "Private Security Center",
+      "120-Seat Presentation Theater",
+      "Underground Executive Parking",
+      "Smart Energy Management",
+      "Private Fitness Hub"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "agent": {
+      "name": "Elena Rostova",
+      "photo": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80",
+      "phone": "+1 (212) 555-0143",
+      "email": "e.rostova@nestefy.com",
+      "experience": "9 Years"
+    },
+    "featured": true
+  },
+  {
+    "id": "nest-006",
+    "name": "Bel Air Crest Estate",
+    "description": "Tucked away behind exclusive security gates in Bel Air, this estate sits on a lush 2-acre flat parcel. A neoclassical architectural tour-de-force reimagined for the modern collector. Highlighting museum-grade display lighting, a massive main master suite with dual bathrooms, a wellness center with an indoor lap pool, and a private botanical greenhouse.",
+    "price": 22500000,
+    "type": "Mansion",
+    "status": "For Sale",
+    "beds": 7,
+    "baths": 10,
+    "sqft": 16400,
+    "pricePerSqft": 1371,
+    "yearBuilt": 2024,
+    "location": {
+      "city": "Los Angeles",
+      "neighborhood": "Bel Air",
+      "address": "620 Bel Air Crest Rd"
+    },
+    "amenities": [
+      "Indoor & Outdoor Pools",
+      "Manicured Botanical Gardens",
+      "Tennis & Pickleball Courts",
+      "Professional Recording Studio",
+      "Museum-grade Gallery",
+      "Private Security Cabin",
+      "Dual Master En-suites",
+      "Botanical Greenhouse"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "agent": {
+      "name": "Marcus Sterling",
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80",
+      "phone": "+1 (970) 555-0199",
+      "email": "m.sterling@nestefy.com",
+      "experience": "11 Years"
+    },
+    "featured": false
+  },
+  {
+    "id": "nest-007",
+    "name": "Santal Marina Loft",
+    "description": "Combining industrial loft spaciousness with luxury yacht textures. Located directly on the marina waterfront, featuring exposed sandblasted brick walls, concrete support pillars, and warm oil-rubbed bronze details. A giant retractable hangar door opens to a large private deck suspended over the water, complete with an individual yacht slip.",
+    "price": 3100000,
+    "type": "Apartment",
+    "status": "For Sale",
+    "beds": 2,
+    "baths": 2.5,
+    "sqft": 2800,
+    "pricePerSqft": 1107,
+    "yearBuilt": 2022,
+    "location": {
+      "city": "Miami",
+      "neighborhood": "Coconut Grove",
+      "address": "320 S Bayshore Dr, Loft 12"
+    },
+    "amenities": [
+      "Private Yacht Slip",
+      "Retractable Hangar Door",
+      "Waterfront Deck",
+      "Exposed Brick & Metalwork",
+      "Custom Bronze Fixtures",
+      "Full Fitness Studio Access",
+      "Valet Parking Services",
+      "Infinity Spa Bath"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "agent": {
+      "name": "Elena Rostova",
+      "photo": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80",
+      "phone": "+1 (212) 555-0143",
+      "email": "e.rostova@nestefy.com",
+      "experience": "9 Years"
+    },
+    "featured": false
+  },
+  {
+    "id": "nest-008",
+    "name": "Biscayne Bay Office Penthouse",
+    "description": "An exceptional commercial property situated on the top floor of the Biscayne Business Tower. Specially designed for hedge funds, family offices, or private boutique firms. Features dual boardrooms, private executive office suites with private showers, a full culinary bar, and a terrace with stunning sunset views over Biscayne Bay.",
+    "price": 5800000,
+    "type": "Office",
+    "status": "For Sale",
+    "beds": 0,
+    "baths": 6,
+    "sqft": 7500,
+    "pricePerSqft": 773,
+    "yearBuilt": 2023,
+    "location": {
+      "city": "Miami",
+      "neighborhood": "Brickell",
+      "address": "800 Brickell Avenue, Penthouse 4"
+    },
+    "amenities": [
+      "Panoramic Bay Views",
+      "Dual Luxury Boardrooms",
+      "Private Executive Bathrooms",
+      "Bespoke Culinary Bar",
+      "High-security Data Vault",
+      "Executive Helipad Rights",
+      "Smart Environmental Automation",
+      "Private Reception Lobby"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "agent": {
+      "name": "Marcus Sterling",
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80",
+      "phone": "+1 (970) 555-0199",
+      "email": "m.sterling@nestefy.com",
+      "experience": "11 Years"
+    },
+    "featured": true
+  }
+]
